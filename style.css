@@ -1,0 +1,15 @@
+body {
+  scroll-behavior: smooth;
+}
+
+.section {
+  padding: 100px 0;
+}
+
+#home {
+  height: 100vh;
+  background: #0d6efd;
+  color: white;
+  display: flex;
+  align-items: center;
+}
