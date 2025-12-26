@@ -1,5 +1,6 @@
 body {
   scroll-behavior: smooth;
+  padding-top: 70px; /* Fix navbar overlap */
 }
 
 .section {
@@ -7,9 +8,10 @@ body {
 }
 
 #home {
-  height: 100vh;
-  background: #0d6efd;
+  min-height: 100vh;
+  background-color: #0d6efd;
   color: white;
   display: flex;
   align-items: center;
+  justify-content: center;
 }
